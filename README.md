@@ -117,7 +117,7 @@ Full CQRS architecture on NestJS with Prisma, Socket.IO for live messaging, and 
 
 <img src="https://streak-stats.demolab.com?user=hamza-elmoudden&theme=synthwave&hide_border=true"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hamza-elmoudden&theme=react-dark&hide_border=true&area=true&bg_color=0d1117"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hamza-elmoudden&theme=github-compact&hide_border=true"/>
 
 </div>
 
