@@ -28,7 +28,7 @@ I'm a **full-stack developer with a backend-first mindset**, focused on designin
 <tr>
 <td width="33%" valign="top">
 
-### 🏗️ FastNest
+### 🏗️ [FastNest](https://github.com/hamza-elmoudden/fastnest)
 **A NestJS-inspired framework for FastAPI**
 
 Brings Nest's modular, decorator-driven architecture to Python. Includes a CLI generator, scoped guards/interceptors, and native WebSocket gateway support.
@@ -112,12 +112,12 @@ Full CQRS architecture on NestJS with Prisma, Socket.IO for live messaging, and 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hamza-elmoudden&show_icons=true&theme=synthwave&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamza-elmoudden&layout=compact&theme=synthwave&hide_border=true&langs_count=8"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=hamza-elmoudden&show_icons=true&theme=synthwave&hide_border=true&count_private=true&include_all_commits=true"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hamza-elmoudden&layout=compact&theme=synthwave&hide_border=true&langs_count=8"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hamza-elmoudden&theme=synthwave&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=hamza-elmoudden&theme=synthwave&hide_border=true"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hamza-elmoudden&theme=react-dark&hide_border=true&area=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hamza-elmoudden&theme=react-dark&hide_border=true&area=true&bg_color=0d1117"/>
 
 </div>
 
@@ -135,9 +135,9 @@ Full CQRS architecture on NestJS with Prisma, Socket.IO for live messaging, and 
 
 <div align="center">
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://instagram.com/YOUR-INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://linkedin.com/in/hamza-elmouddane"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:hamzaelmouddane2000@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://instagram.com/hamza_elmouddane"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="https://protfolio-ec3f6.firebaseapp.com"><img src="https://img.shields.io/badge/Portfolio-6EE7B7?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 
 </div>
