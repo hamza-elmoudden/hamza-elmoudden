@@ -168,11 +168,23 @@ Booking API, GraphQL store, user management API and more. 59+ repos.
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=hamza-elmoudden&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=f97316&include_all_commits=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamza-elmoudden&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=10b981" alt="top langs"/>
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=hamza-elmoudden&theme=tokyonight&hide_border=true&background=0d1117&ring=10b981&fire=f97316&currStreakLabel=10b981" alt="streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hamza-elmoudden&theme=react-dark&hide_border=true&bg_color=0d1117&color=10b981&line=f97316&point=ffffff" alt="activity graph" width="95%"/>
+<br/>
+
+**Most used languages**
+
+<img src="https://img.shields.io/badge/TypeScript-77.78%25-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-9.76%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Python-6.53%25-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML-1.81%25-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1.61%25-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/10b981/hamza-elmoudden" alt="contribution chart" width="95%"/>
 
 </div>
 
@@ -181,7 +193,11 @@ Booking API, GraphQL store, user management API and more. 59+ repos.
 ## 🏆 Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=hamza-elmoudden&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="trophies"/>
+<img src="https://img.shields.io/badge/🏗️%20Framework%20Author-FastNest-10b981?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/📦%20Published-PyPI-3776AB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/✅%20Tests-66%20%2B%2067%20passing-f97316?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🔐%20Security-Multi--round%20audited-8b5cf6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🔥%20Streak-22%20days-ef4444?style=for-the-badge"/>
 </div>
 
 ---
