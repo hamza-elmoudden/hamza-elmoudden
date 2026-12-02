@@ -1,37 +1,50 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=6EE7B7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;Backend-Focused+Full-Stack+Developer;Building+Open-Source+Frameworks+%26+Libraries;Node.js+%7C+Python+%7C+TypeScript" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:10b981,100:f97316&height=220&section=header&text=Hamza%20Elmouddane&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20OSS%20Builder%20%7C%20Framework%20Author&descSize=18&descAlignY=60&animation=fadeIn" alt="header" width="100%"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=I+don't+just+build+apps.;I+build+the+tools+developers+build+apps+with.;TypeScript+%7C+Python+%7C+Go;Ship+fast.+Refine+in+versions.+Learn+out+loud." alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=hamza-elmoudden&label=Profile%20views&color=10b981&style=flat-square" alt="views"/>
+<img src="https://img.shields.io/badge/Based%20in-Morocco%20🇲🇦-c1272d?style=flat-square" alt="Morocco"/>
+<img src="https://img.shields.io/badge/Open%20to-Opportunities-10b981?style=flat-square" alt="open to work"/>
 
 </div>
 
-<br/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E293B&height=180&section=header&text=Hamza%20Elmouddane&fontSize=42&fontColor=6EE7B7&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%7C%20OSS%20Builder%20%7C%20Framework%20Author&descAlignY=58&descSize=16&descColor=94A3B8" width="100%"/>
+## 👨‍💻 About Me
 
-<br/>
+Full-stack developer with a **backend-first mindset**. I design and ship **open-source frameworks and libraries**, and I care as much about API design and DX as I do about performance.
 
-## 🚀 About Me
+```ts
+const hamza = {
+  role: "Backend Engineer & Framework Author",
+  location: "Morocco 🇲🇦",
+  focus: ["Developer tooling", "Real-time systems", "Distributed systems", "Load balancing"],
+  languages: ["TypeScript", "Python", "Go"],
+  philosophy: "Design systems first, then implement.",
+  currentlyLearning: ["Go backend (net/http, chi, middleware)", "AI engineering"],
+  speaks: ["English", "العربية", "Darija", "Français"],
+};
+```
 
-I'm a **full-stack developer with a backend-first mindset**, focused on designing and shipping **open-source frameworks and libraries**. I don't just build apps — I build the *tools* other developers build apps with.
+---
 
-- 🔭 Currently building **developer tooling** in TypeScript/Node.js and Python
-- 🧠 Deeply interested in **framework internals**, distributed systems, and load balancing
-- 🛠️ I design systems first, then implement — API design and DX matter as much as performance to me
-- 📈 Always iterating: I ship fast, refine through versions, and learn out loud
-- 🌍 Based in Morocco 🇲🇦 — writing technical content in English, thinking in Darija
-
-<br/>
-
-## 🧩 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🏗️ [FastNest](https://github.com/hamza-elmoudden/fastnest)
-**A NestJS-inspired framework for FastAPI**
+### 🏗️ [FastNest](https://github.com/hamza-elmoudden)
+**NestJS-inspired framework for FastAPI**
 
-Brings Nest's modular, decorator-driven architecture to Python. Includes a CLI generator, scoped guards/interceptors, and native WebSocket gateway support.
+Modular, decorator-driven architecture for Python. CLI generator, scoped guards/interceptors, native WebSocket gateway support.
 
 `Python` `FastAPI` `Typer` `AsyncIO`
 
@@ -40,22 +53,22 @@ Brings Nest's modular, decorator-driven architecture to Python. Includes a CLI g
 </td>
 <td width="33%" valign="top">
 
-### ⚖️ PilotIQ
-**Zero-dependency load-aware router**
+### ⚖️ [PilotIQ](https://github.com/hamza-elmoudden)
+**Zero-dependency smart route broker**
 
-A routing library that mounts directly into Node.js/NestJS/Express apps — no external server, no database. Hybrid pressure + geo-aware scoring with a live health dashboard.
+Mounts directly into Node.js / NestJS / Express apps. No external server, no database. Hybrid pressure + geo-aware scoring with a live health dashboard.
 
 `Node.js` `NestJS` `Express`
 
-✅ 67 passing tests · ⚡ Zero external dependencies
+✅ 67 passing tests · ⚡ Zero deps
 
 </td>
 <td width="33%" valign="top">
 
-### ⚡ Zomra
+### ⚡ [Zomra](https://github.com/hamza-elmoudden)
 **Real-time social events platform**
 
-Full CQRS architecture on NestJS with Prisma, Socket.IO for live messaging, and a React/TypeScript frontend. Hardened through multiple security audits.
+Full CQRS on NestJS with Prisma and Socket.IO for live messaging, React/TypeScript frontend. Hardened through multiple security audits.
 
 `NestJS` `CQRS` `Prisma` `Socket.IO` `React`
 
@@ -63,42 +76,69 @@ Full CQRS architecture on NestJS with Prisma, Socket.IO for live messaging, and 
 
 </td>
 </tr>
+<tr>
+<td valign="top">
+
+### 🔒 SecureZone
+**Zero-knowledge file collaboration**
+
+Zone-based secure file management with E2E encryption and user-owned keys. SaaS + self-hosted.
+
+</td>
+<td valign="top">
+
+### ✨ Safa IA
+**AI-powered skincare platform**
+
+NestJS / CQRS backend powering AI-driven skincare treatment flows.
+
+</td>
+<td valign="top">
+
+### 🎯 More on my profile
+Booking API, GraphQL store, user management API and more. 59+ repos.
+
+[**Browse repositories →**](https://github.com/hamza-elmoudden?tab=repositories)
+
+</td>
+</tr>
 </table>
 
-<br/>
+---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
 **Languages**
-<br/>
+
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 
 **Backend & Frameworks**
-<br/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
 
 **Data & Infra**
-<br/>
+
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
 
 **Tools**
-<br/>
+
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white"/>
@@ -106,46 +146,44 @@ Full CQRS architecture on NestJS with Prisma, Socket.IO for live messaging, and 
 
 </div>
 
-<br/>
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=hamza-elmoudden&show_icons=true&theme=synthwave&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hamza-elmoudden&layout=compact&theme=synthwave&hide_border=true&langs_count=8"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hamza-elmoudden&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=f97316&include_all_commits=true" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamza-elmoudden&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=10b981" alt="top langs"/>
 
-<img src="https://streak-stats.demolab.com?user=hamza-elmoudden&theme=synthwave&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=hamza-elmoudden&theme=tokyonight&hide_border=true&background=0d1117&ring=10b981&fire=f97316&currStreakLabel=10b981" alt="streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hamza-elmoudden&theme=github-compact&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hamza-elmoudden&theme=react-dark&hide_border=true&bg_color=0d1117&color=10b981&line=f97316&point=ffffff" alt="activity graph" width="95%"/>
 
 </div>
 
-<br/>
+---
 
 ## 🏆 Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=hamza-elmoudden&theme=darkhub&no-frame=true&row=1&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=hamza-elmoudden&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="trophies"/>
 </div>
 
-<br/>
+---
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
-<a href="https://linkedin.com/in/hamza-elmouddane"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:hamzaelmouddane2000@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://instagram.com/hamza_elmouddane"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://protfolio-ec3f6.firebaseapp.com"><img src="https://img.shields.io/badge/Portfolio-6EE7B7?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://linkedin.com/in/hamza-elmouddane-08a140296"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://protfolio-ec3f6.firebaseapp.com"><img src="https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=firebase&logoColor=white"/></a>
 
-</div>
+<br/><br/>
 
-<br/>
+> 💡 *Always curious, always coding.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,100:0F172A&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,50:10b981,100:0f172a&height=110&section=footer" width="100%" alt="footer"/>
 
-<div align="center">
-<i>💡 Always curious, always coding.</i>
 </div>
