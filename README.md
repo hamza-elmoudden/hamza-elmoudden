@@ -148,6 +148,21 @@ Booking API, GraphQL store, user management API and more. 59+ repos.
 
 ---
 
+## 📌 Quick Stats
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Total%20Commits-1.2k+-10b981?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Contributions-1,339-10b981?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Repositories-59-f97316?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Active%20Repos%20(this%20month)-4-f97316?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Commits%20(this%20month)-98-3178C6?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Longest%20Streak-22%20days-8b5cf6?style=for-the-badge&logo=fireship&logoColor=white"/>
+
+</div>
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
