@@ -184,7 +184,7 @@ Booking API, GraphQL store, user management API and more. 59+ repos.
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/10b981/hamza-elmoudden" alt="contribution chart" width="95%"/>
+<img src="./assets/activity-graph.svg" alt="contribution line graph" width="95%"/>
 
 </div>
 
